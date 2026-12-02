@@ -1,0 +1,27 @@
+# Core scraping
+google-play-scraper>=1.2.4
+requests>=2.31.0
+
+# Data
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Sentiment model
+transformers>=4.40.0
+torch>=2.0.0
+datasets>=2.19.0
+
+# Reports
+matplotlib>=3.8.0
+wordcloud>=1.9.3
+fpdf2>=2.7.9
+
+# Config & env
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+
+# Jira integration
+tqdm>=4.66.0
+
+# Optional: OpenAI title generation
+# openai>=1.0.0

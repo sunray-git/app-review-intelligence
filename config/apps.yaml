@@ -1,0 +1,8 @@
+apps:
+  Edumerge:
+    android_package: com.edumerge.dashboard
+    ios_id: '596343429'
+  GoogleMaps:
+    ios_id: '585027354'
+  HDFC:
+    ios_id: '6504402552'

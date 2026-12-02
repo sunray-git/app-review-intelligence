@@ -1,0 +1,25 @@
+# Jira project configuration
+# Edit this file before using --create-jira-tickets
+
+# Your Jira project key (e.g., PROJ, APP, MOBILE)
+project_key: YOUR_PROJECT_KEY
+
+# Issue type to create (Bug, Task, Story, etc.)
+issue_type: Bug
+
+# Labels applied to every ticket created by this tool
+labels:
+  - App_Review
+
+# Optional: custom field values specific to your Jira instance.
+# Find your custom field IDs in Jira > Project Settings > Fields,
+# or by inspecting the JSON of an existing issue via the REST API.
+#
+# Example:
+# custom_fields:
+#   customfield_10229:
+#     value: "Found in Production"
+#   customfield_11187:
+#     - value: "MobileTeam"
+
+custom_fields: {}
